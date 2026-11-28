@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Intent-Aware Whole-Body Coordination for Human–Humanoid Collaborative Transport</title>
+<meta content="An object-centric whole-body controller and human motion intent learning for collaborative transport, from translation and rotation to object tilting, narrow passages, and dumping." name="description"/>
+<meta content="#2056a7" name="theme-color"/>
+<meta content="Intent-Aware Whole-Body Coordination for Human–Humanoid Collaborative Transport" property="og:title"/>
+<meta content="Coordinating locomotion and manipulation through human motion intent." property="og:description"/>
+<meta content="website" property="og:type"/>
+<link href="assets/project-icon.webp" rel="icon" type="image/webp"/>
+<link href="styles.css" rel="stylesheet"/>
+<script defer="" src="main.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-nav">
+<a aria-label="Project home" class="brand" href="#top"><img alt="" height="32" src="assets/project-icon.webp" width="32"/></a>
+<nav aria-label="Page sections"><a href="#abstract">Abstract</a><a href="#experiments">Experiments</a><a href="#method">Method</a></nav>
+</header>
+<main id="main">
+<section aria-labelledby="project-title" class="hero container" id="top">
+<div class="project-heading"><span aria-hidden="true" class="title-logo-frame"><img alt="" class="title-logo" height="616" src="assets/project-icon.webp" width="616"/></span><h1 id="project-title"><span class="title-line">Intent-Aware Whole-Body Coordination for</span>
+<span class="title-line">Human–Humanoid Collaborative Transport</span>
+</h1></div><div aria-label="Project resources" class="publication-links" role="group">
+<button aria-label="Paper link coming soon" class="publication-link" disabled="" title="Paper link coming soon" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6M9 16h6"></path></svg><span>Paper</span></button>
+<button aria-label="arXiv link coming soon" class="publication-link" disabled="" title="arXiv link coming soon" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m6 3 12 18M18 3l-5 7M11 14l-5 7M8 3l10 15"></path></svg><span>arXiv</span></button>
+<button aria-label="Code coming soon" class="publication-link code-link" disabled="" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m8 6-6 6 6 6M16 6l6 6-6 6M14 3l-4 18"></path></svg><span>Code</span><span class="resource-status">Coming soon</span></button>
+</div>
+<div class="video-frame overview-video"><video aria-label="Project overview: Intent-Aware Whole-Body Coordination for Human–Humanoid Collaborative Transport" controls="" playsinline="" poster="assets/overview.webp" preload="metadata"><source src="assets/overview.mp4" type="video/mp4"/>Your browser does not support HTML video. <a href="assets/overview.mp4">Download the overview video</a>.</video></div></section><section aria-labelledby="abstract-title" class="section pale" id="abstract"><div class="abstract-content"><h2 id="abstract-title">Abstract</h2><p>We present an intent-aware framework for human–humanoid collaborative transport that coordinates locomotion and manipulation across translation, yaw rotation, and deliberate object tilting. An object-centric whole-body controller uses object-consistent kinematic and load-dependent posture guidance to promote grasp consistency and balance across varying payloads. Human motion intent is learned through virtual impedance interactions and distilled into a proprioceptive policy, enabling sustained transport as guiding forces diminish. Real-world experiments demonstrate basic motion coordination with 1 kg and 6 kg payloads, narrow-passage traversal, and collaborative transport and dumping.</p></div></section>
+<section aria-labelledby="experiments-title" class="section container" id="experiments"><h2 id="experiments-title">Experiment</h2><section aria-labelledby="basic-title" class="experiment-block" id="basic-motion"><h3 id="basic-title">Basic Motion Coordination</h3>
+
+<div class="experiment-toolbar"><span>Object payload</span><div aria-label="Choose object payload" class="segmented" role="group"><button aria-pressed="true" data-payload="1" type="button">1 kg</button><button aria-pressed="false" data-payload="6" type="button">6 kg</button></div><span aria-live="polite" class="visually-hidden" id="payload-status">Showing 1 kg demonstrations</span></div>
+<div class="video-grid">
+<figure class="experiment"><div class="video-frame" style="aspect-ratio:1280 / 394"><video aria-label="Longitudinal translation with a 1 kg payload" controls="" data-aspect-1="1280 / 394" data-aspect-6="1280 / 402" data-motion="longitudinal" playsinline="" poster="assets/longitudinal-1kg-cropped.webp" preload="none"><source src="assets/longitudinal-1kg-cropped.mp4" type="video/mp4"/>Your browser does not support HTML video.</video></div><figcaption><h4>(a) Longitudinal translation</h4></figcaption></figure>
+<figure class="experiment"><div class="video-frame" style="aspect-ratio:1280 / 388"><video aria-label="Lateral translation with a 1 kg payload" controls="" data-aspect-1="1280 / 388" data-aspect-6="1280 / 382" data-motion="lateral" playsinline="" poster="assets/lateral-1kg-cropped.webp" preload="none"><source src="assets/lateral-1kg-cropped.mp4" type="video/mp4"/>Your browser does not support HTML video.</video></div><figcaption><h4>(b) Lateral translation</h4></figcaption></figure>
+<figure class="experiment"><div class="video-frame" style="aspect-ratio:1280 / 394"><video aria-label="Yaw rotation with a 1 kg payload" controls="" data-aspect-1="1280 / 394" data-aspect-6="1280 / 384" data-motion="yaw" playsinline="" poster="assets/yaw-1kg-cropped.webp" preload="none"><source src="assets/yaw-1kg-cropped.mp4" type="video/mp4"/>Your browser does not support HTML video.</video></div><figcaption><h4>(c) Yaw rotation</h4></figcaption></figure>
+<figure class="experiment"><div class="video-frame" style="aspect-ratio:1280 / 384"><video aria-label="Object tilting with a 1 kg payload" controls="" data-aspect-1="1280 / 384" data-aspect-6="1280 / 374" data-motion="tilt" playsinline="" poster="assets/tilt-1kg-cropped.webp" preload="none"><source src="assets/tilt-1kg-cropped.mp4" type="video/mp4"/>Your browser does not support HTML video.</video></div><figcaption><h4>(d) Object tilting</h4></figcaption></figure>
+</div>
+<noscript><p>JavaScript is disabled. View the 6 kg demonstrations directly: <a href="assets/longitudinal-6kg-cropped.mp4">longitudinal translation</a>, <a href="assets/lateral-6kg-cropped.mp4">lateral translation</a>, <a href="assets/yaw-6kg-cropped.mp4">yaw rotation</a>, <a href="assets/tilt-6kg-cropped.mp4">object tilting</a>.</p></noscript>
+</section><section aria-labelledby="passage-title" class="experiment-block" id="passage"><h3 id="passage-title">Narrow-Passage Traversal</h3><div class="video-frame task-video"><video aria-label="Narrow-passage traversal experiment" controls="" playsinline="" poster="assets/narrow-passage.webp" preload="none"><source src="assets/narrow-passage.mp4" type="video/mp4"/>Your browser does not support HTML video.</video></div></section><section aria-labelledby="dumping-title" class="experiment-block" id="dumping"><h3 id="dumping-title">Collaborative Transport and Dumping</h3><div class="video-frame wide task-video"><video aria-label="Collaborative transport and dumping experiment" controls="" playsinline="" poster="assets/transport-dumping.webp" preload="none"><source src="assets/transport-dumping.mp4" type="video/mp4"/>Your browser does not support HTML video.</video></div></section></section>
+
+<section aria-labelledby="method-title" class="section pale" id="method">
+<div class="container">
+<h2 id="method-title">Method Overview</h2>
+<figure class="method-figure"><a aria-label="Open the full-resolution method framework in a new tab" class="diagram-link" href="assets/method-overview.webp" rel="noopener" target="_blank"><img alt="Framework: a teacher learns motion intent with privileged observations and virtual human–object interactions; DAgger distills the teacher into a student with a GRU proprioceptive history encoder. At deployment, the student supplies roll rate, forward velocity, lateral velocity and yaw rate commands to a frozen whole-body controller, followed by joint PD control." height="1189" loading="lazy" src="assets/method-overview.webp" width="2353"/><span class="zoom-label">View full resolution</span></a><figcaption><p class="section-lead">The WBC is pretrained with kinematic and load-dependent posture guidance. A privileged teacher learns to interpret physical interaction, and a recurrent student is distilled from the teacher using proprioceptive histories. During deployment, the student and frozen WBC coordinate collaborative transport and tilting.</p></figcaption></figure>
+</div>
+</section></main>
+<footer><div class="container"><div class="attribution">
+<p>This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" rel="noopener" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io/" rel="noopener" target="_blank">Nerfies</a> project page. You are free to borrow the source code of this website, we just ask that you link back to this page in the footer.</p>
+<p>This website is licensed under a <a href="http://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener" target="_blank">Creative Commons Attribution-ShareAlike 4.0 International License</a>.</p>
+</div><a class="back-top" href="#top">Back to top</a></div></footer>
+</body>
+</html>
